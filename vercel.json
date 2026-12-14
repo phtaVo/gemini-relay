@@ -1,0 +1,6 @@
+{
+  "functions": {
+    "api/gemini.js": {}
+  },
+  "regions": ["iad1"]
+}
