@@ -1,6 +1,6 @@
 {
   "functions": {
-    "api/gemini.js": {}
+    "api/gemini.js": { "maxDuration": 30 }
   },
   "regions": ["iad1"]
 }
